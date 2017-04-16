@@ -12,5 +12,5 @@
 ### Using SPH0645LM4H-B Mems Microphone and I2S
 * [Outline](https://github.com/RTEP13/rtep-spectrum-analyser/wiki/Outline)
 * [Platform(s)](https://github.com/RTEP13/rtep-spectrum-analyser/wiki/Platform(s)2)
-* [Hardware Design]
-* [I2S Tutorials]
+* [Hardware Design](https://github.com/RTEP13/rtep-spectrum-analyser/wiki/Hardware-Design)
+* [I2S Tutorials](https://github.com/RTEP13/rtep-spectrum-analyser/wiki/I2S-Tutorials)
