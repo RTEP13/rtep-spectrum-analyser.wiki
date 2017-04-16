@@ -1,5 +1,5 @@
 # Table of Contents
-## [Home](https://github.com/RTEP13/rtep-spectrum-analyser/wiki)
+### [Home](https://github.com/RTEP13/rtep-spectrum-analyser/wiki)
 ### Using AD7705 and SPI
 * [Data Acquisition and Communication](https://github.com/RTEP13/rtep-spectrum-analyser/wiki/Data-Acquisition-and-Communication)
 * [Data Processing](https://github.com/RTEP13/rtep-spectrum-analyser/wiki/Data-Processing)
