@@ -9,7 +9,7 @@
 * [GUI](https://github.com/RTEP13/rtep-spectrum-analyser/wiki/GUI)
 * [Conclusion](https://github.com/RTEP13/rtep-spectrum-analyser/wiki/Conclusion)
 
-### Using AD7705 and I2S
+### Using SPH0645LM4H-B Mems Microphone and I2S
 * [Outline](https://github.com/RTEP13/rtep-spectrum-analyser/wiki/Outline)
 * [Platform(s)](https://github.com/RTEP13/rtep-spectrum-analyser/wiki/Platform(s)2)
 * [Hardware Design]
