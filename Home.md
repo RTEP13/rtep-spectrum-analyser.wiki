@@ -1,7 +1,7 @@
 # Project Outline
 
 
-# Table of Contents
+## Table of Contents
 
 ### Using AD7705 and SPI
 * [Data Acquisition and Communication](https://github.com/RTEP13/rtep-spectrum-analyser/wiki/Data-Acquisition-and-Communication)
