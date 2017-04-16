@@ -1,13 +1,12 @@
 ### Table of Contents
 
-[Intro](https://github.com/RTEP13/rtep-spectrum-analyser/wiki/Intro)
+*[Intro](https://github.com/RTEP13/rtep-spectrum-analyser/wiki/Intro)
+*[Platform(s)](https://github.com/RTEP13/rtep-spectrum-analyser/wiki/Platform(s))
 
-[Platform(s)](https://github.com/RTEP13/rtep-spectrum-analyser/wiki/Platform(s))
+*[Data Acquisition and Communication](https://github.com/RTEP13/rtep-spectrum-analyser/wiki/Data-Acquisition-and-Communication)
 
-[Data Acquisition and Communication](https://github.com/RTEP13/rtep-spectrum-analyser/wiki/Data-Acquisition-and-Communication)
+*[Data Processing](https://github.com/RTEP13/rtep-spectrum-analyser/wiki/Data-Processing)
 
-[Data Processing](https://github.com/RTEP13/rtep-spectrum-analyser/wiki/Data-Processing)
+*[GUI](https://github.com/RTEP13/rtep-spectrum-analyser/wiki/GUI)
 
-[GUI](https://github.com/RTEP13/rtep-spectrum-analyser/wiki/GUI)
-
-[Conclusion](https://github.com/RTEP13/rtep-spectrum-analyser/wiki/Conclusion)
+*[Conclusion](https://github.com/RTEP13/rtep-spectrum-analyser/wiki/Conclusion)
