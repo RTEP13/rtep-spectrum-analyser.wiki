@@ -1,4 +1,4 @@
-# Project Outline
+## Project Outline
 
 
 ## Table of Contents
