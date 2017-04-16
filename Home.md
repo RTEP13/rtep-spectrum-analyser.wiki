@@ -1,6 +1,3 @@
-## Project Outline
-
-
 ## Table of Contents
 
 ### Using AD7705 and SPI
