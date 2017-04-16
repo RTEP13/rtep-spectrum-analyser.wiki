@@ -1,2 +1,1 @@
 ADC -> SPI  AD7705
-ADC -> I2S  Mems Mic
