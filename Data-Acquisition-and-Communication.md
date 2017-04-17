@@ -16,6 +16,7 @@ The [AD7705](https://github.com/RTEP13/rtep-spectrum-analyser/blob/master/projec
 ![](https://www.mathworks.com/help/supportpkg/raspberrypiio/ug/spi_diagram2.png)
 
 ## Pin Connections for SPI 
+The below image shows the pin layout for the original Raspberry Pi(left) and the respective connections of those pins to the AD7705(top right). The pin layout of the AD7705 is also inset in the bottom right for reference
 ![](https://raw.githubusercontent.com/RTEP13/rtep-spectrum-analyser/master/project/docs/Original_Pi_AD7705_SPI.png)
 
 ## Pinout for Raspbserry Pi 2 and 3
