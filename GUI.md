@@ -1,19 +1,8 @@
-qt was used for the gui because ...
+QT was used for the GUI of this project as it is a flexible and portable framework which can be used on a variety of different platforms. The X Windows system also supports QT which means that the application windows can be hosted securely over a network via SSH.
 
-- cross platform. supported even on the xwindows system which is probably the biggest plus side for using this.
-- extensive documentation
-- open source
+The layout tools provided by QT make it easy to arrange objects in the application so that they may resize appropriately to fit any screen.
 
-using the layout tools
-
-- good for automatic resizing therefore good on any screen
-- 
-
-using widgets, qt classes which already have the functionality written into them
-
-- qt classes already have functionality written into them, you just need to interface
-- object oriented means good for creating two plots, three buttons etc which leads on to...
-
+In QT, interactions with objects generate signals which are sent to slots via the connect function. This is used in the interaction between the 
 slots and signals
 
 - when objects are interacted with, they generate certain signals
