@@ -16,3 +16,9 @@
 * [Sharing your laptop internet connection with a Pi over Ethernet Cable](https://anwaarullah.wordpress.com/2013/08/12/sharing-wifi-internet-connection-with-raspberry-pi-through-lanethernet-headless-mode/)
 * [Configure-Putty-for-X11-forwarding](https://github.com/RTEP13/rtep-spectrum-analyser/wiki/Configure-Putty-for-X11-forwarding)
 * [SSH into Raspberry Pi Zero over USB](https://github.com/RTEP13/rtep-spectrum-analyser/wiki/SSH-into-Raspberry-Pi-Zero-over-USB)
+
+### YouTube Video
+
+<a href="https://youtu.be/4PhRXSpjjgg
+" target="_blank"><img src="https://youtu.be/4PhRXSpjjgg/0.jpg" 
+alt="RTEP Spectrum Analyser" width="240" height="180" border="10" /></a>
