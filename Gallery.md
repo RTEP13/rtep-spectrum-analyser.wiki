@@ -13,9 +13,9 @@
     </tr>
     <tr valign="top">
         <td width="25%">AD7705 Example Config<br><a href=""><img width="133" src="https://raw.githubusercontent.com/RTEP13/rtep-spectrum-analyser/master/project/source/hardware/SPH0645LM4H-B_Mic_Board/_plot/png/kicad-rtep-audio-spectrum-analyser-1.png"></a></td>
-        <td width="25%">PCB for AD7705 Breakout<br><a href=""><img width="133" src="https://raw.githubusercontent.com/RTEP13/rtep-spectrum-analyser/master/project/source/hardware/SPH0645LM4H-B_Mic_Board/_plot/png/rtep-audio-spectrum-analyser-ray-traced.png"></a></td>
-        <td width="25%">Front view of I2S Mic<br><a href=""><img width="133" src="https://raw.githubusercontent.com/RTEP13/rtep-spectrum-analyser/master/project/source/hardware/SPH0645LM4H-B_Mic_Board/_plot/png/rtep-audio-spectrum-analyser-front.png"></a></td>
-        <td width="25%">Rear view of I2S Mic<br><a href=""><img width="133" src="https://raw.githubusercontent.com/RTEP13/rtep-spectrum-analyser/master/project/source/hardware/SPH0645LM4H-B_Mic_Board/_plot/png/rtep-audio-spectrum-analyser-back.png"></a></td>
+        <td width="25%">I2C Mic Board<br><a href="https://raw.githubusercontent.com/RTEP13/rtep-spectrum-analyser/master/project/source/hardware/SPH0645LM4H-B_Mic_Board/_plot/png/rtep-audio-spectrum-analyser-ray-traced.png"><img width="133" src="https://raw.githubusercontent.com/RTEP13/rtep-spectrum-analyser/master/project/source/hardware/SPH0645LM4H-B_Mic_Board/_plot/png/rtep-audio-spectrum-analyser-ray-traced.png"></a></td>
+        <td width="25%">Front view of I2S Mic<br><a href="https://raw.githubusercontent.com/RTEP13/rtep-spectrum-analyser/master/project/source/hardware/SPH0645LM4H-B_Mic_Board/_plot/png/rtep-audio-spectrum-analyser-front.png"><img width="133" src="https://raw.githubusercontent.com/RTEP13/rtep-spectrum-analyser/master/project/source/hardware/SPH0645LM4H-B_Mic_Board/_plot/png/rtep-audio-spectrum-analyser-front.png"></a></td>
+        <td width="25%">Rear view of I2S Mic<br><a href="https://raw.githubusercontent.com/RTEP13/rtep-spectrum-analyser/master/project/source/hardware/SPH0645LM4H-B_Mic_Board/_plot/png/rtep-audio-spectrum-analyser-back.png"><img width="133" src="https://raw.githubusercontent.com/RTEP13/rtep-spectrum-analyser/master/project/source/hardware/SPH0645LM4H-B_Mic_Board/_plot/png/rtep-audio-spectrum-analyser-back.png"></a></td>
     </tr>
 
 </table>
