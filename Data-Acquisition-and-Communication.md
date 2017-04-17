@@ -11,7 +11,7 @@ The [AD7705](https://github.com/RTEP13/rtep-spectrum-analyser/blob/master/projec
 
 [Gordon @ Drogon's SPI on the Raspberry Pi guide](https://projects.drogon.net/understanding-spi-on-the-raspberry-pi/)
 
-[Sparkfun SPI Guide with information of I2C as well(I2C is not necessary for this project)](https://learn.sparkfun.com/tutorials/raspberry-pi-spi-and-i2c-tutorial)
+[Sparkfun SPI Guide with information of I2C as well](https://learn.sparkfun.com/tutorials/raspberry-pi-spi-and-i2c-tutorial) (I2C is not necessary for this project)
 
 ![](https://www.mathworks.com/help/supportpkg/raspberrypiio/ug/spi_diagram2.png)
 
