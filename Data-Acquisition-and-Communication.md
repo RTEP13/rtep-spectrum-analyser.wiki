@@ -4,8 +4,8 @@ The [AD7705](https://github.com/RTEP13/rtep-spectrum-analyser/blob/master/projec
 
 
 ### Links to Serial Peripheral Interface (SPI) Tutorials
-[Pi SPI Pins](https://pinout.xyz/pinout/spi)</br>
-[Sparkfun SPI Tutorials](https://learn.sparkfun.com/tutorials/serial-peripheral-interface-spi)</br>
+[Pi SPI Pins](https://pinout.xyz/pinout/spi)..
+[Sparkfun SPI Tutorials](https://learn.sparkfun.com/tutorials/serial-peripheral-interface-spi)..
 [Gordon @ Drogon's SPI on the Raspberry Pi guide](https://projects.drogon.net/understanding-spi-on-the-raspberry-pi/)</br>
 [Sparkfun SPI Guide with information of I2C as well(I2C is not necessary for this project)](https://learn.sparkfun.com/tutorials/raspberry-pi-spi-and-i2c-tutorial)</br>
 
