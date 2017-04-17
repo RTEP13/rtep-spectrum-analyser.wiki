@@ -11,5 +11,5 @@
 * [Hardware Design](https://github.com/RTEP13/rtep-spectrum-analyser/wiki/Hardware-Design)
 * [I2S Tutorials](https://github.com/RTEP13/rtep-spectrum-analyser/wiki/I2S-Tutorials)
 
-## Other Resources
+### Other Resources
 * [Sharing your laptop internet connection with a Pi over Ethernet Cable](https://anwaarullah.wordpress.com/2013/08/12/sharing-wifi-internet-connection-with-raspberry-pi-through-lanethernet-headless-mode/)
