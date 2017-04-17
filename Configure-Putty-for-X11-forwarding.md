@@ -1,0 +1,1 @@
+[Configure Putty for X11 forwarding.](http://blog.whaleygeek.co.uk/x11-on-raspberry-pi-remote-login-from-your-laptop/) 
