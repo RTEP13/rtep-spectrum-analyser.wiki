@@ -1,1 +1,1 @@
-links
+[AdaFruit Raspberry Pi Wiring. This tutorial is designed to work with the Raspberry Pi B+, 2, 3, and Zero ](https://learn.adafruit.com/adafruit-i2s-mems-microphone-breakout/raspberry-pi-wiring-and-test)
