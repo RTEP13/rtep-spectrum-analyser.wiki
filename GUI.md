@@ -13,3 +13,5 @@ x windows
 - not so good for real time fast processing (goal of this project) since ssh is the bottleneck but good for other applications that don't require real time display of data
 - also secure
 - can be done remotely
+
+[![Video demo](https://i.ytimg.com/vi/4PhRXSpjjgg/maxresdefault.jpg)](https://www.youtube.com/watch?v=4PhRXSpjjgg)
