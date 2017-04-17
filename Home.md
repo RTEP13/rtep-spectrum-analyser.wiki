@@ -1,5 +1,5 @@
-## Table of Contents
-
+# Table of Contents
+### [Home](https://github.com/RTEP13/rtep-spectrum-analyser/wiki)
 ### Using AD7705 and SPI
 * [Data Acquisition and Communication](https://github.com/RTEP13/rtep-spectrum-analyser/wiki/Data-Acquisition-and-Communication)
 * [Data Processing](https://github.com/RTEP13/rtep-spectrum-analyser/wiki/Data-Processing)
@@ -10,3 +10,6 @@
 ### Using SPH0645LM4H-B Mems Microphone and I2S
 * [Hardware Design](https://github.com/RTEP13/rtep-spectrum-analyser/wiki/Hardware-Design)
 * [I2S Tutorials](https://github.com/RTEP13/rtep-spectrum-analyser/wiki/I2S-Tutorials)
+
+### Other Resources
+* [Sharing your laptop internet connection with a Pi over Ethernet Cable](https://anwaarullah.wordpress.com/2013/08/12/sharing-wifi-internet-connection-with-raspberry-pi-through-lanethernet-headless-mode/)
