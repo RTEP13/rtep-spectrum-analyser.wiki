@@ -17,7 +17,13 @@ The [AD7705](https://github.com/RTEP13/rtep-spectrum-analyser/blob/master/projec
 
 ## Pin Connections for SPI 
 ![](https://raw.githubusercontent.com/RTEP13/rtep-spectrum-analyser/master/project/docs/Original_Pi_AD7705_SPI.png)
+
 ## Pinout for Raspbserry Pi 2 and 3
+Whilst the schematics for the AD7705 example board were designed with the Raspberry Pi 1 in mind, they may also be utilized on more recent models of the Pi. Care should be taken with the following pins:
+* Pin 4 is a No Connect on the original Pi and is a 5V power pin on newer models. 
+* Pin 13 was GPIO pin 21 on the original Pi and is GPIO pin 27 on newer models.
+* Pin 14 was a No Connect on the original Pi and is Ground pin on newer models.
+* Pin 17 was a No Connect on the original Pi and is a 3.3V power pin on newer models.  
 ![](https://raw.githubusercontent.com/RTEP13/rtep-spectrum-analyser/master/project/docs/RP2_Pinout.png)
 
 ## Pinout for AD7705
